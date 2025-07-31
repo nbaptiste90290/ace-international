@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ACE International High School</title>
+    <style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f9f9f9;
+        color: #333;
+    }
+
+    /* Navbar styles */
+    .navbar {
+        background-color: teal;
+        display: flex;
+        align-items: center;
+        padding: 50px 60px;
+        flex-wrap: wrap;
+    }
+
+    .navbar img {
+        height: 80px;
+        margin-right: 20px;
+    }
+
+    .navbar form.search-bar {
+        display: flex;
+        align-items: center;
+        margin-right: auto;
+    }
+
+    .navbar .search-bar input {
+        padding: 6px 10px;
+        border: none;
+        border-radius: 5px 0 0 5px;
+        font-size: 14px;
+        outline: none;
+    }
+
+    .navbar .search-bar button {
+        padding: 6px 10px;
+        background-color: darkblue;
+        color: white;
+        border: none;
+        border-radius: 0 5px 5px 0;
+        cursor: pointer;
+    }
+
+    .navbar .search-bar button:hover {
+        background-color: navy;
+    }
+
+    .navbar a {
+        color: white;
+        text-decoration: none;
+        margin-left: 20px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .navbar a:hover {
+        color: yellow;
+        text-decoration: underline;
+    }
+
+    /* Footer */
+    .footer {
+        background-color: skyblue;
+        padding: 40px 20px;
+        color: #000;
+    }
+
+    .footer table {
+        width: 100%;
+    }
+
+    .footer td {
+        vertical-align: top;
+        padding: 20px;
+    }
+
+    .footer small {
+        display: block;
+        margin-top: 20px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .navbar {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .navbar a {
+            margin: 10px 0;
+        }
+
+        .navbar form.search-bar {
+            margin: 10px 0;
+            width: 100%;
+        }
+
+        .navbar .search-bar input {
+            width: 70%;
+        }
+
+        .navbar .search-bar button {
+            width: 30%;
+        }
+
+        .section {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .section div {
+            margin: 10px 0;
+        }
+    }
+</style>
+
+    </head>
+        <div class="navbar">
+        <img src="image/N.png" alt="Logo">
+
+        <form id="searchForm" class="search-bar">
+  <input type="text" id="searchInput" placeholder="Search the site..." />
+  <button type="submit">Search</button>
+</form>
+
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="academics.html">Academics</a>
+        <a href="admission.html">Admissions</a>
+        <a href="partners.html">Partners</a>
+    </div>
+
+     <h1><font color="darkblue">ACE international high school</h1>
+        <video src="image/1.mp4" autoplay muted loop width="100%"></video>
+           <div class="footer">
+        <table>
+            <tr>
+                <td>
+                    <h2>OFFICE</h2>
+                    GPS: GN-0860-3246<br><br>
+                    No. 5 Cube St,<br>
+                    Afienya East, Tema - Ghana.<br><br>
+                    info@tais-gh.com<br>
+                    administration@tais-gh.com<br><br>
+                    +233-264-110-385 / +233-560-476-530<br>
+                    +233-593-717-933<br><br>
+                    Opening Hours: 6:00 — 17:00
+                    <small>© 2024 The Ace International School. All Rights Reserved.</small>
+                </td>
+                <td></td>
+                <td>
+                    <h2>QUICK LINKS</h2>
+                    About TAIS<br><br>
+                    PreSchool Curriculum<br><br>
+                    Grade School Curriculum<br><br>
+                    JHS Curriculum<br><br>
+                    Careers<br><br>
+
+                    <h2>SOCIAL</h2>
+                    Facebook<br><br>
+                    Twitter<br><br>
+                    Instagram<br><br>
+                    LinkedIn<br><br>
+                    YouTube<br><br>
+                    Privacy policy &nbsp;&nbsp;&nbsp; Disclaimer &nbsp;&nbsp;&nbsp; Cookies
+                </td>
+            </tr>
+        </table>
+    </div>
+    <body><script>
+  const searchForm = document.getElementById('searchForm');
+  searchForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    const query = document.getElementById('searchInput').value.toLowerCase().trim();
+
+    const pages = {
+      'home': 'index.html',
+      'about': 'about.html',
+      'contact': 'contact.html',
+      'admissions': 'admissions.html',
+      'school': 'ace/index.html'
+    };
+
+    if (pages[query]) {
+      window.location.href = pages[query];
+    } else {
+      alert("No match found. Try: Home, About, Contact, Admissions.");
+    }
+  });
+</script>
+</body>
+              
+              
+</html>
